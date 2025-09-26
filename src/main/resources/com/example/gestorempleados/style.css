@@ -49,3 +49,53 @@
 .tarjeta {
     -fx-fill: white;
 }
+
+.menuInferior {
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+}
+
+.backgroundEmpleado {
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-background-color: rgba(217, 217, 217, 0.6);
+    -fx-border-color: rgba(0, 0, 0, 0.3);
+}
+
+.backgroundEmpleadoSuperior {
+    -fx-border-radius: 5px 5px 0px 0px;
+    -fx-background-radius: 5px 5px 0px 0px;
+    -fx-background-color: rgba(217, 217, 217, 0.6);
+    -fx-border-color: rgba(0, 0, 0, 0.3);
+}
+
+.backgroundEmpleadoMedio {
+    -fx-background-color: rgba(217, 217, 217, 0.6);
+    -fx-border-color: rgba(0, 0, 0, 0.3);
+}
+
+.backgroundEmpleadoInferior {
+    -fx-border-radius: 0px 0px 5px 5px;
+    -fx-background-radius: 0px 0px 5px 5px;
+    -fx-background-color: rgba(217, 217, 217, 0.6);
+    -fx-border-color: rgba(0, 0, 0, 0.3);
+}
+
+.panelContrataciones {
+    -fx-border-radius: 45px;
+    -fx-background-radius: 45px;
+    -fx-border-color: rgba(0, 0, 0, 0.3);
+}
+
+.textFieldContrataciones {
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-border-color: #456882;
+    -fx-label-padding: 10px;
+}
+
+.botonesContrataciones {
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-background-color: #294358;
+}

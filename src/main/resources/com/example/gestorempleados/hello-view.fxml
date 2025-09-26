@@ -8,6 +8,9 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.paint.Color?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Rectangle?>
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
@@ -16,8 +19,8 @@
       <Pane prefHeight="602.0" prefWidth="1192.0">
             <Pane prefHeight="91.0" prefWidth="1199.0">
                <children>
-                  <TextField layoutX="128.0" layoutY="29.0" prefHeight="26.0" prefWidth="348.0" promptText="Buscar un empleado..." styleClass="barraBuscador" />
-                  <ImageView fitHeight="14.0" fitWidth="16.0" layoutX="445.0" layoutY="36.0" opacity="0.71" pickOnBounds="true" preserveRatio="true">
+                  <TextField layoutX="133.0" layoutY="29.0" prefHeight="26.0" prefWidth="348.0" promptText="Buscar un empleado..." styleClass="barraBuscador" />
+                  <ImageView fitHeight="14.0" fitWidth="16.0" layoutX="450.0" layoutY="36.0" opacity="0.71" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@resources/svg/Lupa.png" />
                      </image>
@@ -245,7 +248,61 @@
                </Pane>
             </children>
          </Pane>
-         <Pane layoutY="-1.0" prefHeight="611.0" prefWidth="127.0" />
+         <Pane layoutY="-1.0" prefHeight="611.0" prefWidth="127.0">
+            <children>
+               <Text fill="#294358" layoutX="17.0" layoutY="56.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LOGO" textAlignment="CENTER" wrappingWidth="92.61199188232422">
+                  <font>
+                     <Font name="System Bold" size="32.0" />
+                  </font>
+               </Text>
+               <Text fill="#00000099" layoutX="29.0" layoutY="165.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Panel" />
+               <ImageView fitHeight="20.0" fitWidth="22.0" layoutX="6.0" layoutY="150.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@resources/svg/Panel.png" />
+                  </image>
+               </ImageView>
+               <Text fill="#00000099" layoutX="29.0" layoutY="199.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Empleados" />
+               <ImageView fitHeight="20.0" fitWidth="22.0" layoutX="6.0" layoutY="184.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@resources/svg/Empleados.png" />
+                  </image>
+               </ImageView>
+               <Text fill="#00000099" layoutX="29.0" layoutY="234.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Contrataciones" />
+               <ImageView fitHeight="20.0" fitWidth="22.0" layoutX="4.0" layoutY="219.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@resources/svg/Contrataciones.png" />
+                  </image>
+               </ImageView>
+               <Text fill="#00000099" layoutX="27.0" layoutY="268.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Departamentos" />
+               <ImageView fitHeight="20.0" fitWidth="22.0" layoutX="3.0" layoutY="253.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@resources/svg/Departamentos2.png" />
+                  </image>
+               </ImageView>
+               <Line endX="64.0" layoutX="63.0" layoutY="306.0" startX="-69.5" stroke="#d9d9d9" />
+               <Text fill="#00000099" layoutX="12.0" layoutY="336.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Equipos" />
+               <Text fill="#00000099" layoutX="103.0" layoutY="339.0" strokeType="OUTSIDE" strokeWidth="0.0" text="+">
+                  <font>
+                     <Font size="19.0" />
+                  </font>
+               </Text>
+               <Text fill="#00000099" layoutX="27.0" layoutY="372.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Desarrollo 1" />
+               <Text fill="#00000099" layoutX="27.0" layoutY="403.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Ventas 2" />
+               <Circle fill="#8f3b3b" layoutX="17.0" layoutY="398.0" radius="2.0" stroke="#00000004" strokeType="INSIDE" />
+               <Circle fill="#8ac08d" layoutX="17.0" layoutY="367.0" radius="2.0" stroke="TRANSPARENT" strokeType="INSIDE" />
+               <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#294358" height="44.0" layoutX="16.0" layoutY="490.0" stroke="TRANSPARENT" strokeType="INSIDE" styleClass="menuInferior" width="96.0" />
+               <Text fill="WHITE" layoutX="24.0" layoutY="518.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Empresa">
+                  <font>
+                     <Font size="14.0" />
+                  </font>
+               </Text>
+               <ImageView fitHeight="20.0" fitWidth="20.0" layoutX="84.0" layoutY="503.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@resources/svg/AjustesEmpresa.png" />
+                  </image>
+               </ImageView>
+            </children>
+         </Pane>
       </Pane>
    </children>
 </VBox>
