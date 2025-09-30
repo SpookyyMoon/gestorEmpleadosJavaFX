@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+
+<Pane xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.gestorempleados.EmpleadoItemControlador"
+      layoutX="14.0" layoutY="410.0" prefHeight="44.0" prefWidth="1037.0"
+      styleClass="backgroundEmpleadoMedio" stylesheets="@style.css">
+
+    <Text fx:id="nombre" layoutX="117.0" layoutY="19.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Jane Doe"/>
+    <Text fx:id="departamento" layoutX="370.0" layoutY="28.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Publicidad"/>
+    <Text fx:id="fecha" layoutX="621.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="10/06/2025"/>
+    <Text fx:id="email" layoutX="851.0" layoutY="19.0" strokeType="OUTSIDE" strokeWidth="0.0"
+          text="janedoe@ejemplo.com"/>
+    <Text fx:id="telefono" layoutX="851.0" layoutY="36.0" strokeType="OUTSIDE" strokeWidth="0.0" text="+34 123456789"/>
+    <Text fx:id="puesto" fill="#616161" layoutX="113.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0"
+          text="Comercial"/>
+    <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="61.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@resources/svg/EmpleadoImagen.png"/>
+    </ImageView>
+    <CheckBox layoutX="16.0" layoutY="14.0" mnemonicParsing="false"/>
+    <ImageView fitHeight="18.0" fitWidth="18.0" layoutX="828.0" layoutY="5.0" nodeOrientation="INHERIT"
+               pickOnBounds="true" preserveRatio="true">
+        <Image url="@resources/svg/telefono.png"/>
+    </ImageView>
+    <ImageView fitHeight="18.0" fitWidth="18.0" layoutX="828.0" layoutY="23.0" nodeOrientation="INHERIT"
+               pickOnBounds="true" preserveRatio="true">
+        <Image url="@resources/svg/email.png"/>
+    </ImageView>
+</Pane>
