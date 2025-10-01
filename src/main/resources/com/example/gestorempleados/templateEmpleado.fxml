@@ -1,34 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
 
-<?import javafx.scene.text.Text?>
-<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.CheckBox?>
 <?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
 
-<Pane xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="com.example.gestorempleados.EmpleadoItemControlador"
-      layoutX="14.0" layoutY="410.0" prefHeight="44.0" prefWidth="1037.0"
-      styleClass="backgroundEmpleadoMedio" stylesheets="@style.css">
+<Pane prefHeight="68.0" prefWidth="1642.0" style="-fx-background-color: #f0f0f0;" styleClass="backgroundEmpleadoMedio" stylesheets="@style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gestorempleados.EmpleadoItemControlador">
 
-    <Text fx:id="nombre" layoutX="117.0" layoutY="19.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Jane Doe"/>
-    <Text fx:id="departamento" layoutX="370.0" layoutY="28.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Publicidad"/>
-    <Text fx:id="fecha" layoutX="621.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="10/06/2025"/>
-    <Text fx:id="email" layoutX="851.0" layoutY="19.0" strokeType="OUTSIDE" strokeWidth="0.0"
-          text="janedoe@ejemplo.com"/>
-    <Text fx:id="telefono" layoutX="851.0" layoutY="36.0" strokeType="OUTSIDE" strokeWidth="0.0" text="+34 123456789"/>
-    <Text fx:id="puesto" fill="#616161" layoutX="113.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0"
-          text="Comercial"/>
-    <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="61.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true">
-        <Image url="@resources/svg/EmpleadoImagen.png"/>
+
+    <Text fx:id="nombre" layoutX="506.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Jane Doe">
+      <font>
+         <Font size="17.0" />
+      </font></Text>
+    <Text fx:id="departamento" layoutX="805.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Publicidad" textAlignment="CENTER">
+      <font>
+         <Font size="18.0" />
+      </font></Text>
+    <Text fx:id="fecha" layoutX="1120.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" text="10/06/2025" textAlignment="CENTER">
+      <font>
+         <Font size="18.0" />
+      </font></Text>
+    <Text fx:id="email" layoutX="1456.0" layoutY="29.0" strokeType="OUTSIDE" strokeWidth="0.0" text="janedoe@ejemplo.com">
+      <font>
+         <Font size="16.0" />
+      </font></Text>
+    <Text fx:id="telefono" layoutX="1456.0" layoutY="50.0" strokeType="OUTSIDE" strokeWidth="0.0" text="+34 123456789">
+      <font>
+         <Font size="16.0" />
+      </font></Text>
+    <Text fx:id="puesto" fill="#616161" layoutX="508.0" layoutY="50.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Comercial">
+      <font>
+         <Font size="14.0" />
+      </font></Text>
+    <ImageView fitHeight="60.0" fitWidth="60.0" layoutX="234.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@resources/svg/EmpleadoImagen.png" />
     </ImageView>
-    <CheckBox layoutX="16.0" layoutY="14.0" mnemonicParsing="false"/>
-    <ImageView fitHeight="18.0" fitWidth="18.0" layoutX="828.0" layoutY="5.0" nodeOrientation="INHERIT"
-               pickOnBounds="true" preserveRatio="true">
-        <Image url="@resources/svg/telefono.png"/>
+    <CheckBox layoutX="52.0" layoutY="20.0" mnemonicParsing="false">
+      <font>
+         <Font size="20.0" />
+      </font></CheckBox>
+    <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="1432.0" layoutY="14.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true">
+        <Image url="@resources/svg/telefono.png" />
     </ImageView>
-    <ImageView fitHeight="18.0" fitWidth="18.0" layoutX="828.0" layoutY="23.0" nodeOrientation="INHERIT"
-               pickOnBounds="true" preserveRatio="true">
-        <Image url="@resources/svg/email.png"/>
+    <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="1432.0" layoutY="36.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true">
+        <Image url="@resources/svg/email.png" />
     </ImageView>
 </Pane>

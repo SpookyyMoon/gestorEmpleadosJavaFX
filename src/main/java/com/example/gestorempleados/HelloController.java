@@ -40,7 +40,7 @@ public class HelloController {
             EmpleadoItemControlador controlador = loader.getController();
             controlador.setEmpleado(empleado); // Obtiene el controlador y le pasa los daots
 
-            HBox.setMargin(paneEmpleado, new Insets(0, 30, 0, 30)); // Margen entre empleados
+            HBox.setMargin(paneEmpleado, new Insets(0, 75, 0, 75)); // Margen entre empleados
             contenedorEmpleadosHello.getChildren().add(paneEmpleado);
         }
     }
